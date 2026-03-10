@@ -1,0 +1,59 @@
+/* remove margens padrão do navegador */
+body {
+    margin: 10;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(145, 211, 231);
+    color: rgb(223, 220, 40)
+}
+
+/* cabeçalho do site */
+header {
+    background-color: rgb(13, 12, 54);
+    padding: 10px;
+    text-align: center;
+}
+
+/* menu */
+nav a {
+    color white;
+    text-decoration: none;
+    margin: 100px;
+    font-weight: bold;
+}
+
+/* efeito quando passa o mouse */
+nav a:hover {
+    color: rgb(90, 194, 207);
+}
+/* área principal */
+main {
+    padding:20px
+}
+/* caixa de cada jogo */
+.game {
+    background-color:rgb(10, 22, 49);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+/* tútulo do jogo */
+.game h2 {
+    color:rgb(25, 207, 231);
+}
+/* botão */
+button {
+    background-color: chocolate;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+/* efeito do botão */
+button:hover {
+    background-color: rgb(20, 238, 220);
+}
+/* rodapé */
+footer {
+    background-color: chocolate;
+    text-align: center;
+    padding: 10px 15px;
+}
